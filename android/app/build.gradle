@@ -32,8 +32,8 @@ android {
         applicationId = "com.mytracksdarren.roe"
         minSdk = 24
         targetSdk = flutter.targetSdkVersion
-        versionCode 8
-        versionName "1.0.8"
+        versionCode 10
+        versionName "1.1.1"
 
     }
 
@@ -66,3 +66,7 @@ android {
 flutter {
     source = "../.."
 }
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi
+tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
+// << GIT_ALL_IN_ONE:preBuildStartApi
